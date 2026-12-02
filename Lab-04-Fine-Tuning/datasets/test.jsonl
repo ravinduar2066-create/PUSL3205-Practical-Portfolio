@@ -1,0 +1,12 @@
+{"question": "What time can I visit on Saturday?", "answer": "The shop opens from 9 AM to 6 PM Monday through Saturday.", "topic": "opening hours", "keywords": ["9 AM", "6 PM"]}
+{"question": "Which city is your store in?", "answer": "The shop is located in Kandy, Sri Lanka.", "topic": "location", "keywords": ["Kandy", "Sri Lanka"]}
+{"question": "How long do I have to return an unused purchase?", "answer": "Unused items can be returned within 7 days with the receipt.", "topic": "returns", "keywords": ["7 days", "receipt"]}
+{"question": "What is the shipping fee anywhere in Sri Lanka?", "answer": "Islandwide delivery costs LKR 500.", "topic": "delivery", "keywords": ["500", "delivery"]}
+{"question": "How long is a notebook computer covered?", "answer": "Laptops include a 12-month warranty.", "topic": "warranty", "keywords": ["12", "warranty"]}
+{"question": "What do you charge to diagnose a faulty PC?", "answer": "A diagnostic check costs LKR 1500.", "topic": "repair", "keywords": ["1500", "diagnostic"]}
+{"question": "Which card networks do you accept?", "answer": "We accept cash, Visa and Mastercard.", "topic": "payment", "keywords": ["Visa", "Mastercard"]}
+{"question": "What is the price of your eight gigabyte DDR4 memory?", "answer": "An 8GB DDR4 RAM module costs LKR 6500.", "topic": "ram", "keywords": ["6500", "DDR4"]}
+{"question": "How much should I budget for a 512GB solid state drive?", "answer": "A 512GB SSD costs LKR 12000.", "topic": "ssd", "keywords": ["12000", "SSD"]}
+{"question": "Which email address handles customer assistance?", "answer": "Email support@example.com for assistance.", "topic": "support", "keywords": ["support@example.com"]}
+{"question": "What is the fee for building a desktop?", "answer": "PC assembly costs LKR 3000.", "topic": "assembly", "keywords": ["3000", "assembly"]}
+{"question": "Do I pay extra to collect my order in person?", "answer": "Store pickup is free for all orders.", "topic": "pickup", "keywords": ["free", "pickup"]}

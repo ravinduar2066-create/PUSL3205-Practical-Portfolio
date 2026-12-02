@@ -1,0 +1,13 @@
+question,answer,topic,keywords
+What time can I visit on Saturday?,The shop opens from 9 AM to 6 PM Monday through Saturday.,opening hours,"['9 AM', '6 PM']"
+Which city is your store in?,"The shop is located in Kandy, Sri Lanka.",location,"['Kandy', 'Sri Lanka']"
+How long do I have to return an unused purchase?,Unused items can be returned within 7 days with the receipt.,returns,"['7 days', 'receipt']"
+What is the shipping fee anywhere in Sri Lanka?,Islandwide delivery costs LKR 500.,delivery,"['500', 'delivery']"
+How long is a notebook computer covered?,Laptops include a 12-month warranty.,warranty,"['12', 'warranty']"
+What do you charge to diagnose a faulty PC?,A diagnostic check costs LKR 1500.,repair,"['1500', 'diagnostic']"
+Which card networks do you accept?,"We accept cash, Visa and Mastercard.",payment,"['Visa', 'Mastercard']"
+What is the price of your eight gigabyte DDR4 memory?,An 8GB DDR4 RAM module costs LKR 6500.,ram,"['6500', 'DDR4']"
+How much should I budget for a 512GB solid state drive?,A 512GB SSD costs LKR 12000.,ssd,"['12000', 'SSD']"
+Which email address handles customer assistance?,Email support@example.com for assistance.,support,['support@example.com']
+What is the fee for building a desktop?,PC assembly costs LKR 3000.,assembly,"['3000', 'assembly']"
+Do I pay extra to collect my order in person?,Store pickup is free for all orders.,pickup,"['free', 'pickup']"
